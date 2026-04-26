@@ -1,0 +1,16 @@
+{
+  "value": [
+    {
+      "@search.action": "upload",
+      "uid": "<your-document-id>",
+      "snippet": "<extracted text or chunk content goes here>",
+      "blob_url": "https://<your-storage>.blob.core.windows.net/<container>/<file>",
+      "sharepoint_file_path": "https://<tenant>.sharepoint.com/sites/<site>/<library>/<file>",
+      "original_id": "<sharepoint drive item id>",
+      "allowedEntraGroups": [
+        "<entra-oid-of-user-or-group-1>",
+        "<entra-oid-of-user-or-group-2>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+        "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+
+        "TENANT_ID": "<your-entra-tenant-guid>",
+        "SP_GROUP_CLIENT_ID": "<api-app-registration-client-id>",
+        "SP_GROUP_CLIENT_SECRET": "<api-app-registration-client-secret>",
+
+        "AZURE_APPCONFIG_ENDPOINT": "https://<your-appconfig>.azconfig.io",
+        "StorageAccountUri": "https://<your-storage>.blob.core.windows.net",
+
+        "SEARCH_ENDPOINT": "https://<your-search>.search.windows.net",
+        "SEARCH_KEY": "<search-admin-or-query-key>",
+
+        "FOUNDRY_PROJECT_ENDPOINT": "https://<your-foundry-account>.services.ai.azure.com/api/projects/<project-name>",
+        "FOUNDRY_AGENT_NAME": "<your-agent-name>",
+        "FOUNDRY_MODEL": "gpt-4.1"
+    }
+}
